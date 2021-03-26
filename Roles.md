@@ -12,6 +12,7 @@
     
     * [Κουγιουμτζίδης Ιωάννης](https://github.com/JohnKougioum)
     * [Θανασούλης Ιωάννης](https://github.com/JohnThanassoulis)
+    * [Μαλούδης Απόστολος](https://github.com/tolismaloudis)
 
 * Back-end
     * [Κωνσταντινίδης Βασίλειος](https://github.com/vasilis2000)
