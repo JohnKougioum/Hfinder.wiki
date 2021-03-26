@@ -19,6 +19,6 @@
 * Back-end
     * Lead:
         * [Κωνσταντινίδης Βασίλειος](https://github.com/vasilis2000)
-    * Assistant Back-end
+    * Assistant
         * [Κουγιουμτζίδης Ιωάννης](https://github.com/JohnKougioum)
         * [Λαφιώτης Νικόλαος](https://github.com/nikosalin)
