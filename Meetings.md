@@ -2,4 +2,11 @@
 ###### 12/03/2021
 
 * Session 1
+    * _Description:_ Γνωριμίες και αρχικές συζητήσεις.
     * [Notes](https://github.com/JohnKougioum/Hfind/tree/main/Sessions/Session-1)
+
+###### 17/03/2021
+
+* Session 2
+    * _Desription:_ Λεπτομέριες του πρότζεκτ.
+    * [Notes](https://github.com/JohnKougioum/Hfind/tree/main/Sessions/Session-2)
