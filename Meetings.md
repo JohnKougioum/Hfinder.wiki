@@ -10,3 +10,9 @@
 * Session 2
     * _Desription:_ Λεπτομέριες του πρότζεκτ.
     * [Notes](https://github.com/JohnKougioum/Hfind/tree/main/Sessions/Session-2)
+
+###### 26/03/2021
+
+* Session 3
+    * _Description:_ Functional Requirements
+    * [Notes](https://github.com/JohnKougioum/Hfinder/tree/main/Sessions/Session-3)
