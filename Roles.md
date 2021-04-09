@@ -15,6 +15,7 @@
         * [Θανασούλης Ιωάννης](https://github.com/JohnThanassoulis)
     * Assistant:
         * [Μαλούδης Απόστολος](https://github.com/tolismaloudis)
+        * [Λαφιώτης Νικόλαος](https://github.com/nikosalin)
 
 * Back-end
     * Lead:
