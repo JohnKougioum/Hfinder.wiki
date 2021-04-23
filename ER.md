@@ -1,1 +1,1 @@
-(https://raw.githubusercontent.com/JohnKougioum/Hfinder/main/Back-end/DB/DB.png)
+![ER Diagram](https://raw.githubusercontent.com/JohnKougioum/Hfinder/main/Back-end/DB/DB.png)
