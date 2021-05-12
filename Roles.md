@@ -22,4 +22,4 @@
         * [Κωνσταντινίδης Βασίλειος](https://github.com/vasilis2000)
     * Assistant
         * [Κουγιουμτζίδης Ιωάννης](https://github.com/JohnKougioum)
-        * [Λαφιώτης Νικόλαος](https://github.com/nikosalin)
+
