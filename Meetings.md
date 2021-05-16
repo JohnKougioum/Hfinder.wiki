@@ -16,3 +16,9 @@
 * Session 3
     * _Description:_ Functional Requirements
     * [Notes](https://github.com/JohnKougioum/Hfinder/tree/main/Sessions/Session-3)
+
+###### 03/04/2021
+
+* Session 4
+    * _Description:_ Προσδιορισμός ρόλων
+    * [Notes](https://github.com/JohnKougioum/Hfinder/tree/main/Sessions/Session-3)
