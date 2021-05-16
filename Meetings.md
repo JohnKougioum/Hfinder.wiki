@@ -21,4 +21,4 @@
 
 * Session 4
     * _Description:_ Προσδιορισμός ρόλων
-    * [Notes](https://github.com/JohnKougioum/Hfinder/tree/main/Sessions/Session-3)
+    * [Notes](https://github.com/JohnKougioum/Hfinder/tree/main/Sessions/Session-4)
